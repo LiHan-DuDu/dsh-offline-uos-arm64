@@ -1,0 +1,13 @@
+# 二进制安装包体积超过 GitHub 单文件 100 MiB 上限，统一走 Releases 发布，不进版本库
+*.deb
+*.zip
+dist/
+
+# 本地工具与临时探测文件
+.tools/
+_probe.txt
+_probe.py
+_g.out
+_g.err
+_p.out
+_p.err
